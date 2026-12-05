@@ -4,11 +4,11 @@
 
 | Name | Role | GitHub |
 |------|------|--------|
-| ... | Leader (README, main.py, merging PRs, tag v1.0) | ... |
-| ... | Models (models.py) | ... |
-| ... | Storage (storage.py, data/) | ... |
-| ... | UI (ui.py) | ... |
-| ... | Charts and testing (charts.py) | ... |
+| nargess parsaeian | Leader (README, main.py, merging PRs, tag v1.0) | nargessparsaeian-alt |
+| nargess parsaeian | Models (models.py) | nargessparsaeian-alt |
+| nargess parsaeian | Storage (storage.py, data/) | nargessparsaeian-alt |
+| nargess parsaeian | UI (ui.py) | nargessparsaeian-alt |
+| nargess parsaeian | Charts and testing (charts.py) | nargessparsaeian-alt |
 
 ## Description
 
