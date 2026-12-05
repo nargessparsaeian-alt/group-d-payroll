@@ -1,0 +1,4 @@
+type,emp_id,name,department,base_salary,bonus_percent,team_size,overtime_hours,overtime_rate
+Developer,E1,Sara,IT,1000,,,10,8
+Manager,E2,Reza,IT,2000,10,5,,
+Intern,E3,Maryam,HR,400,,,,
